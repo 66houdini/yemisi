@@ -185,8 +185,8 @@ export default function IndexPage() {
         className="grid items-start gap-10 md:gap-16 border-t border-zinc-800 px-6 md:px-20 py-16 md:py-24 md:grid-cols-2"
       >
         <img
-          src={photo("v1728423689/yemisi/PSX_20241008_210120_ak59qj.jpg", 1200)}
-          alt="Oluwayemisi Adebayo lecturing"
+          src={images.businessSchool}
+          alt="Oluwayemisi Adebayo at Nottingham Business School"
           loading="lazy"
           className="w-full rounded-md object-cover object-top md:sticky md:top-24 md:max-h-[80vh]"
         />
@@ -247,7 +247,7 @@ export default function IndexPage() {
                 src={card.img}
                 alt={`Oluwayemisi Adebayo, ${card.title}`}
                 loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover object-top transition duration-700 group-hover:scale-105"
+                className={`absolute inset-0 h-full w-full object-cover ${card.position ?? "object-top"} transition duration-700 group-hover:scale-105`}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
               <div className="absolute inset-x-0 bottom-0 space-y-2 p-5 md:p-6">

@@ -14,9 +14,15 @@ export const logos = {
 export const images = {
   stage: photo("v1794934628/yemisi/Stage_Picture_pdheqc.jpg", 1920),
   strategist: photo("v1794934645/yemisi/Strategist_oeb8qs.png"),
-  lecturer: photo("v1794934657/yemisi/LC_z4hky5.png"),
+  portrait: photo("v1794934657/yemisi/LC_z4hky5.png"),
   bng04797: photo("v1794934629/yemisi/BNG04797_idifjd.jpg"),
   bng05141: photo("v1794934623/yemisi/BNG05141_zmgwcb.jpg"),
+  podiumSmiling: photo("v1795769511/yemisi/34b236803c5f97058ed0fa82d7188760_2_w5uybf.webp"),
+  summitFounders: photo("v1795769514/yemisi/FB_IMG_1793177897392_xl8ccq.jpg"),
+  podiumSpeaking: photo("v1795769521/yemisi/4e31ef982a31f1ad21824d35b7a5c41e_1_rxczyk.webp", 1200),
+  businessSchool: photo("v1795769618/yemisi/PSX_20260905_151650_kns0jx.jpg"),
+  ventureStand: photo("v1795769633/yemisi/PSX_20260905_151541_sn0rbg.jpg"),
+  ief2026: photo("v1795769655/yemisi/PSX_20260905_151808_z4uqwc.jpg"),
 };
 
 export const tagline = "Strategist | Academic | Entrepreneur & Investor | Coach";
@@ -53,17 +59,18 @@ export const roleCards = [
   {
     title: "Entrepreneur",
     text: "Building ventures across marketing, consultancy, technology-driven services and product development.",
-    img: images.bng04797,
+    img: images.ventureStand,
+    position: "object-bottom",
   },
   {
     title: "Lecturer",
     text: "Connecting business theory with industry practice, so knowledge leads to application.",
-    img: images.lecturer,
+    img: images.podiumSpeaking,
   },
   {
     title: "Investor",
     text: "Backing opportunities that create commercial value and sustainable business models.",
-    img: photo("v1727245918/yemisi/2_yf9z5n.jpg"),
+    img: images.summitFounders,
   },
   {
     title: "Coach",
@@ -73,7 +80,7 @@ export const roleCards = [
   {
     title: "Disciple of God",
     text: "Faith that grounds the work, and a purpose to serve people and leave a lasting legacy.",
-    img: photo("v1727245897/yemisi/2-copy_wixqpm.jpg"),
+    img: images.portrait,
   },
 ];
 
@@ -120,7 +127,13 @@ export const bio = {
 export const galleryImages = [
   { src: images.stage, alt: "Oluwayemisi Adebayo speaking on stage" },
   { src: images.strategist, alt: "Oluwayemisi Adebayo, strategist" },
-  { src: images.lecturer, alt: "Oluwayemisi Adebayo lecturing" },
+  { src: images.portrait, alt: "Portrait of Oluwayemisi Adebayo" },
+  { src: images.podiumSpeaking, alt: "Oluwayemisi Adebayo speaking at a podium" },
+  { src: images.podiumSmiling, alt: "Oluwayemisi Adebayo at the podium" },
+  { src: images.businessSchool, alt: "Oluwayemisi Adebayo at Nottingham Business School" },
+  { src: images.ventureStand, alt: "Oluwayemisi Adebayo at the Gradprenuer AI stand" },
+  { src: images.summitFounders, alt: "Oluwayemisi Adebayo with founders at the Nigerian Independence Summit 2026" },
+  { src: images.ief2026, alt: "Oluwayemisi Adebayo at IEF 2026" },
   { src: images.bng04797, alt: "Oluwayemisi Adebayo at an event" },
   { src: images.bng05141, alt: "Portrait of Oluwayemisi Adebayo" },
   { src: photo("v1727655657/C_C_6501_1_t28gpn.jpg"), alt: "Oluwayemisi Adebayo portrait" },
